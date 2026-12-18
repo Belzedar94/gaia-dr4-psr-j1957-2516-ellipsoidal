@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-13",
+  "doi": "10.5281/zenodo.25173518",
+  "files": [
+    {
+      "checksum": "md5:2dc39bdb58d9561a2b7e9178b239f7c1",
+      "key": "no_pulsar_dr4_orbit_code.zip",
+      "size": 21106717
+    },
+    {
+      "checksum": "md5:b71121f63eb42d1ac5203f3a7cbae3cb",
+      "key": "Mathur_2026_no_pulsar_dr4_orbit.pdf",
+      "size": 268157
+    }
+  ],
+  "id": 25173518,
+  "title": "No Radio Pulsar Has a Gaia DR4 Astrometric Orbit"
+}

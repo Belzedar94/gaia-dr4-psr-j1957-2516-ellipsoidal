@@ -1,0 +1,21 @@
+PSRJ     J1957+2516                    lbh+15 
+RAJ      19:57:34.6115            3    sab+16
+DECJ     +25:16:02.076            3    sab+16
+DM       44.137                   3    sab+16
+P0       0.0039616553424040       10   sab+16
+PEPOCH   56408.0                       sab+16
+P1       2.744E-20                9    sab+16
+S1400    0.02                          sab+16
+BINARY   ELL1                          sab+16
+A1       0.283349                 6    sab+16
+PB       0.2381447210             7    sab+16
+PBDOT    1.2E-11                  2    sab+16
+TASC     56407.8681189            6    sab+16
+EPS1     2.0E-5                   30   sab+16
+EPS2     2.0E-5                   20   sab+16
+DIST_DM1 3.067                         cl02
+DIST_DM  2.659                         ymw17
+TYPE     HE[lbh+15],HE[aab+22]
+BINCOMP  UL(?)[sab+16]
+ASSOC    GRS:4FGL_J1957.3+2517[aab+22]
+SURVEY   palfa,FermiAssoc

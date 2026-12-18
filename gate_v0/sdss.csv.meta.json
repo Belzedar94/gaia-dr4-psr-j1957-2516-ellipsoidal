@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T21:36:34Z",
+  "content_type": "text/csv; header=present",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "select specobjid,ra,dec,z,zerr,zwarning,class,subclass,plate,mjd,fiberid from sdss_dr17.specobj where ra between 299.3727055884687 and 299.41570872457584 and dec between 25.24778781997592 and 25.28667670886481",
+      "REQUEST": "doQuery"
+    },
+    "url": "https://datalab.noirlab.edu/tap/sync"
+  },
+  "sha256": "c68e88298d96ace55377b9900f52d19dd8a634458cb93ace875bfef637c133f1",
+  "size": 66
+}

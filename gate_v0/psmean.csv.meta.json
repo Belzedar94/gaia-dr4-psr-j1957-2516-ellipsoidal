@@ -1,0 +1,18 @@
+{
+  "accessed": "2026-12-17T21:38:04Z",
+  "content_type": "text/csv; charset=utf-8",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "dec": 25.267232264420365,
+      "pagesize": 250,
+      "ra": 299.39420715652227,
+      "radius": 0.0015
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv"
+  },
+  "sha256": "aa41c287d7ed57e239f5bfd2bf121dc3b19b0e99b22a28907677083cb60fa0a1",
+  "size": 11554
+}

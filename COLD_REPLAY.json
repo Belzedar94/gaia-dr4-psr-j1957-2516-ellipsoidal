@@ -1,0 +1,62 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "outputs_identical": true,
+  "packages": {
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 6.567,
+      "inputs_sha256": "b8a285c9230f9fb86cbd7e7f2df225686b9fd70df73096829a9afe5b888be7b0",
+      "output_sha256": {
+        "replay/clock.csv": "f1e075ceebe16dd239576adb5bd0e4acb5b08712cc5fb745ea9d80fdf69a92ca",
+        "replay/diagnostics.png": "474721fadec3ef5c023e00676da9ac126e029d96d8624bd101a284c52df4e9fe",
+        "replay/epochs.csv": "042546b355aa0571dca4bcf3e033107fd4c6374d4593e96ca58f0cc1d79bdc6d",
+        "replay/field.csv": "f9dad3c0301d66c8dc759d2f9029822bf01930459c42d74cf2e780d730e7be5e",
+        "replay/null.csv": "014cd34a5d03e746440457713c8b4e9536d30b636c1eceff8377830592689a43",
+        "replay/orbital_wave.png": "643eefc36bab49ce89e64e7c77c67a4b8a50bb39ae876d8b8a8bf5bf92ccedfb",
+        "replay/roche.csv": "e0559a0447efe2c522813957a019a273648ed7f3456178acce2fab4ace9b3f96",
+        "replay/sensitivity.csv": "49794083343d923b6995dbc4a97a0cdb3147e70d59ae309a48ed231b8226c856",
+        "replay/summary.json": "16933be85c7da3ae8b1e11e05227fb417ea9836c73c13fc066a9f0902a33b620"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "J1957+2516 | G=66.320 +/- 7.470 ppt | ZTF blend=6.371 +/- 1.467 ppt | null=0/1999 | injected=60.0 recovered=60.036",
+      "tag": "a",
+      "utc": "2026-12-17T23:50:35Z",
+      "verifier_sha256": "730a005cc9006e9015fc55ec6313f943af911d8519d80d85c2619e43907e182d"
+    },
+    {
+      "elapsed": 6.429,
+      "inputs_sha256": "b8a285c9230f9fb86cbd7e7f2df225686b9fd70df73096829a9afe5b888be7b0",
+      "output_sha256": {
+        "replay/clock.csv": "f1e075ceebe16dd239576adb5bd0e4acb5b08712cc5fb745ea9d80fdf69a92ca",
+        "replay/diagnostics.png": "474721fadec3ef5c023e00676da9ac126e029d96d8624bd101a284c52df4e9fe",
+        "replay/epochs.csv": "042546b355aa0571dca4bcf3e033107fd4c6374d4593e96ca58f0cc1d79bdc6d",
+        "replay/field.csv": "f9dad3c0301d66c8dc759d2f9029822bf01930459c42d74cf2e780d730e7be5e",
+        "replay/null.csv": "014cd34a5d03e746440457713c8b4e9536d30b636c1eceff8377830592689a43",
+        "replay/orbital_wave.png": "643eefc36bab49ce89e64e7c77c67a4b8a50bb39ae876d8b8a8bf5bf92ccedfb",
+        "replay/roche.csv": "e0559a0447efe2c522813957a019a273648ed7f3456178acce2fab4ace9b3f96",
+        "replay/sensitivity.csv": "49794083343d923b6995dbc4a97a0cdb3147e70d59ae309a48ed231b8226c856",
+        "replay/summary.json": "16933be85c7da3ae8b1e11e05227fb417ea9836c73c13fc066a9f0902a33b620"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "J1957+2516 | G=66.320 +/- 7.470 ppt | ZTF blend=6.371 +/- 1.467 ppt | null=0/1999 | injected=60.0 recovered=60.036",
+      "tag": "b",
+      "utc": "2026-12-17T23:50:41Z",
+      "verifier_sha256": "730a005cc9006e9015fc55ec6313f943af911d8519d80d85c2619e43907e182d"
+    }
+  ],
+  "start": "2026-12-17T23:50:28Z"
+}

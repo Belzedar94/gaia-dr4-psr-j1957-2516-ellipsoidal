@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T22:54:19Z",
+  "content_type": "text/csv",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "SELECT TOP 4 * FROM gaiadr4.vari_summary WHERE source_id IN (1834595731470345472,1834595697110606976)",
+      "REQUEST": "doQuery"
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+  },
+  "sha256": "2176348a87a8cfff00dd404f86cdda802ec0d2aec7633181834194de150fe70f",
+  "size": 4206
+}

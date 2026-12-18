@@ -1,0 +1,13 @@
+{
+  "accessed": "2026-12-17T22:58:09Z",
+  "content_type": "application/json",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records/25173518"
+  },
+  "sha256": "95ea9aec1c7ae3c969a6a94d59d962268af108f1d2a709f024adaa01277cf9dc",
+  "size": 7288
+}

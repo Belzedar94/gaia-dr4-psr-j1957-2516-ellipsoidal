@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T22:50:42Z",
+  "content_type": "text/csv",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "SELECT * FROM gaiadr4.spurious_signal WHERE source_id IN (1834595731470345472,1834595697110606976)",
+      "REQUEST": "doQuery"
+    },
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+  },
+  "sha256": "6a6970b5dfde10f7099be5418acdf1eefdb155bc8990c7fc6eb5cb8d79074703",
+  "size": 1523
+}

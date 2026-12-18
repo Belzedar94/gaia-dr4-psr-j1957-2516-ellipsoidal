@@ -1,0 +1,193 @@
+{
+  "1834595697110606976_iad.csv": {
+    "archive": {
+      "accessed": "2026-12-17T21:43:47Z",
+      "content_type": "application/zip",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": {
+          "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+          "FORMAT": "csv",
+          "ID": "1834595697110606976",
+          "RELEASE": "Gaia DR4",
+          "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+          "USE_ZIP_ALWAYS": "true",
+          "VALID_DATA": "false"
+        },
+        "url": "https://gea.esac.esa.int/data-server/data"
+      },
+      "sha256": "ad5282b497b34a0234e7a4e4b9196766c106ed6ba0c7450ac4eb1fcd6823ac10",
+      "size": 128472
+    },
+    "member": "EPOCH_ASTROMETRY_Gaia_DR4_1834595697110606976.csv",
+    "sha256": "a7d4ca6527faf298e3ee84b7dd26bff43eef927ef10dc783cb2f0041a63cebe6"
+  },
+  "1834595697110606976_tfull.csv": {
+    "accessed": "2026-12-17T21:37:24Z",
+    "columns": null,
+    "groups": [
+      1
+    ],
+    "sha256": "91237ec8e382d488b6cf221d0eb37e9e9674e76aa006ce8d3cf92410205a2d60",
+    "size": 221596617,
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=30232/sector_002/EpochPhotometry_30232_002_016.parquet"
+  },
+  "1834595731470345472_iad.csv": {
+    "archive": {
+      "accessed": "2026-12-17T21:38:49Z",
+      "content_type": "application/zip",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": {
+          "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+          "FORMAT": "csv",
+          "ID": "1834595731470345472",
+          "RELEASE": "Gaia DR4",
+          "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+          "USE_ZIP_ALWAYS": "true",
+          "VALID_DATA": "false"
+        },
+        "url": "https://gea.esac.esa.int/data-server/data"
+      },
+      "sha256": "72b68a8c77d6dd41bad03cd00a6ada85a8c8a619285543d0d62ec3d1ebd2c294",
+      "size": 99090
+    },
+    "member": "EPOCH_ASTROMETRY_Gaia_DR4_1834595731470345472.csv",
+    "sha256": "800ca31d509b764a628a3a0330e279da4887ede980aec3679354682bd767f6cf"
+  },
+  "1834595731470345472_tfull.csv": {
+    "accessed": "2026-12-17T21:37:18Z",
+    "columns": null,
+    "groups": [
+      1
+    ],
+    "sha256": "0aa85ae933cab67e2c67273bc520e344c9ced5feded7699a86525706f44f226b",
+    "size": 221596617,
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=30232/sector_002/EpochPhotometry_30232_002_016.parquet"
+  },
+  "field.csv": {
+    "accessed": "2026-12-17T21:37:29Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax,parallax_error,pmra,pmdec,phot_variable_best_class as var,ruwe,astrometric_excess_noise,ipd_frac_multi_peak as mp,blended FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',299.39420715652227,25.267232264420365,.003))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "113cbf7ddd7350cf084673f85f91708ce924bf24df9c54e70060570fa29fde1e",
+    "size": 1420
+  },
+  "meta0.tbl": {
+    "accessed": "2026-12-17T21:40:20Z",
+    "content_type": "text/plain",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "COLUMNS": "expid,filefracday,field,ccdid,qid,filtercode,seeing,maglimit,airmass",
+        "POS": "299.394207,25.267232",
+        "WHERE": "field=640 AND filtercode='zr'"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci"
+    },
+    "sha256": "0ea11b92f3d6728cf0b338d581caf973ed0c3bf27641138258de485213d844c8",
+    "size": 167576
+  },
+  "meta1.tbl": {
+    "accessed": "2026-12-17T21:40:30Z",
+    "content_type": "text/plain",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "COLUMNS": "expid,filefracday,field,ccdid,qid,filtercode,seeing,maglimit,airmass",
+        "POS": "299.394207,25.267232",
+        "WHERE": "field=1637 AND filtercode='zr'"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci"
+    },
+    "sha256": "c058218fb2835de227e09139b1832992a3006ed8100bc3ddeb0bd02a0325dc73",
+    "size": 83517
+  },
+  "meta2.tbl": {
+    "accessed": "2026-12-17T21:41:16Z",
+    "content_type": "text/plain",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "COLUMNS": "expid,filefracday,field,ccdid,qid,filtercode,seeing,maglimit,airmass",
+        "POS": "299.394207,25.267232",
+        "WHERE": "field=640 AND filtercode='zg'"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci"
+    },
+    "sha256": "34946eacf0e2c1a3c402cf1f2d5a6f6d9031b78eaaf4c869d1644022f2e23e5d",
+    "size": 99987
+  },
+  "meta3.tbl": {
+    "accessed": "2026-12-17T21:41:15Z",
+    "content_type": "text/plain",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "COLUMNS": "expid,filefracday,field,ccdid,qid,filtercode,seeing,maglimit,airmass",
+        "POS": "299.394207,25.267232",
+        "WHERE": "field=1637 AND filtercode='zg'"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci"
+    },
+    "sha256": "5709c03e940f1a437c7ae1333cadf1d9c4f36d40b6e94c48b56aa365790a20f1",
+    "size": 8242
+  },
+  "radio.json": {
+    "also": "ATNF PSRCAT v2.9.0",
+    "link": "https://arxiv.org/abs/1608.08880",
+    "psrcat": {
+      "accessed": "2026-12-17T21:31:45Z",
+      "content_type": "application/x-gzip",
+      "last_modified": "Wed, 07 Oct 2026 00:51:03 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz"
+      },
+      "sha256": "55daa29f71f344c8de4064969b5812d6cb3a9b851efae0bef004ac9d5f6740c0",
+      "size": 1249005
+    },
+    "table": "Table 1 of Stovall et al., ApJ 833, 192, 2016"
+  },
+  "ztf.csv": {
+    "accessed": "2026-12-17T21:38:13Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "FORMAT": "csv",
+        "POS": "CIRCLE 299.3942072 25.2672323 0.0014"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves"
+    },
+    "sha256": "281ffbc14b53de56880302de9c2f3e7a7db61cc02a2460c6d53d7774c9b67741",
+    "size": 805518
+  }
+}
